@@ -30,6 +30,10 @@ windres K400Speed.rc -O coff -o K400Speed_res.o
 gcc -O2 -s -mwindows -municode K400Speed.c K400Speed_res.o -o K400Speed.exe -lcomctl32 -ladvapi32 -lshell32 -luser32
 ```
 
+## AI Disclosure
+This project was built with AI assistance (Claude Sonnet 5.5). The code was tested by the maintainer.
+
 ## License
 
 This project is licensed under the MIT License—see the [LICENSE](LICENSE) file for details.
+
