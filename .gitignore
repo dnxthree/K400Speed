@@ -1,0 +1,28 @@
+# Compiled binaries and executables
+*.exe
+*.dll
+*.so
+*.dylib
+*.out
+
+# Object and intermediate files
+*.o
+*.obj
+*.res
+*.lib
+*.a
+*.exp
+
+# Debug files
+*.pdb
+*.ilk
+*.dSYM/
+
+# Visual Studio / VS Code / Build folders
+.vs/
+.vscode/
+x64/
+x86/
+Debug/
+Release/
+build/
